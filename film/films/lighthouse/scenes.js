@@ -167,7 +167,7 @@ shot(S(3) - 0.04, () => {
     up(t) {
       const u = t - from;
       const shake = 0.012 * Math.exp(-u * 1.2);
-      tom.userData.pose({ bend: 0.16, nod: -0.12, L: [0.42, 1.18, 0.34], R: [-0.42, 1.1, 0.3] });
+      tom.userData.pose({ bend: 0.04, nod: -0.06, L: [0.42, 1.18, 0.34], R: [-0.42, 1.1, 0.3] });
       s.userData.focus = [0, 1.3, 0];
       look({ bloom: 0.4, exposure: 1.3 });
       V([shake * Math.sin(t * 50) - 0.25, 1.42 + shake * Math.cos(t * 43), lerp(2.5, 1.9, io(u / 1.6))], [0, 1.58, 0], 42, { ap: 0.02 });
