@@ -1,0 +1,17 @@
+{
+  "name": "storyvoice-film",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Faceless cinematic 3D shorts, timed to a StoryVoice narration.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "setup": "npm install && playwright install chromium --only-shell",
+    "film": "node film.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "three": "^0.188.0"
+  }
+}

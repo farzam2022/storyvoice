@@ -1,6 +1,13 @@
 # StoryVoice
 
-Narrate a story in **your own voice**, with emotion that follows each line. It runs on your Mac, with no account and no fees.
+Tell a true story as a cinematic short, in **your own voice**, with emotion that follows each line. It runs on your Mac, with no account and no fees.
+
+![Shots from the Poon Lim example film](film/preview.jpg)
+
+- **The voice** turns a script into an acted narration that sounds like you. This page explains it, and you can use it alone.
+- **[The film toolkit](film/README.md)** turns that narration into a vertical 3D video with captions, music and effects. The scenes are written in code, by you or an AI assistant. The complete example is [this short](https://youtube.com/shorts/bWXIcFEOJNE).
+
+## How the voice works
 
 Voice cloning usually copies the energy of your sample too. If you recorded it calmly, every line comes out calm, even "Run!". StoryVoice splits the job:
 
@@ -11,7 +18,7 @@ Voice cloning usually copies the energy of your sample too. If you recorded it c
 
 You get the narration, captions timed to the words, and a report that marks any line worth checking.
 
-StoryVoice is a tool built on open models. It is not a new speech model.
+The voice is built on open models. It is not a new speech model.
 
 ## Install
 
@@ -50,6 +57,7 @@ storyvoice examples/lighthouse.txt --voice my-voice.m4a --i-have-permission
 | `story.wav` | the narration |
 | `story.srt` | captions |
 | `words.json` | start and end time of every word |
+| `timing.json` | the same, line by line, for the film toolkit |
 | `report.json` | the scores for each line, and what was heard |
 
 | Option | What it does | Default |

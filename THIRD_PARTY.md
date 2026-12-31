@@ -10,3 +10,14 @@ StoryVoice does not include any model. It downloads these on first use, under th
 | [mlx-audio](https://github.com/Blaizzy/mlx-audio) | running the speech models | Prince Canuma and contributors | MIT |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | checking the words | SYSTRAN | MIT |
 | NumPy, SciPy, soundfile | sound processing | their authors | BSD |
+
+The film toolkit installs these separately:
+
+| What | Used for | Licence shown by its source |
+|---|---|---|
+| [three.js](https://github.com/mrdoob/three.js) | 3D | MIT |
+| [esbuild](https://github.com/evanw/esbuild) | bundling | MIT |
+| [Playwright](https://github.com/microsoft/playwright), with a Chromium build | drawing the frames | Apache 2.0; Chromium has its own notices |
+| [ffmpeg](https://ffmpeg.org/legal.html) | video files | LGPL or GPL, depending on the build |
+
+Captions use Gill Sans from macOS. No font file is included.

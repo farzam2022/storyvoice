@@ -1,0 +1,18 @@
+# True story: Poon Lim, the only survivor of SS Benlomond, 1942
+voice: A man in his late twenties with a medium-low, natural voice
+pause: 0.5
+
+[urgent and shocked, breathless, as if it is happening right now] This man can barely swim. And his ship just sank.
+[serious and dark, building tension] It's 1942. A German submarine hit it, in the middle of the Atlantic.
+[very quiet, slow and grave, almost a whisper] He's the only one who will survive.
+[warm and intimate, a little hopeful] His name is Poon Lim. He finds a small wooden raft, with food for about fifty days.
+[slow, in disbelief, stressing the number] He'll be out here for a hundred and thirty-three.
+[starts excited and hopeful, then suddenly crushed and quiet] One day, a ship comes close. The crew sees him. And it sails away.
+[low, tired and hopeless] Then the food runs out.
+[clever and determined, picking up energy] So he takes the spring from his flashlight, and bends it into a fish hook.
+[gritty and determined] He drinks the rain. He catches birds with his hands.
+[amazed and thrilled, loud, then a proud punch on the last words] He even catches a shark. With a nail.
+[tense and fearful, in the middle of a storm] And he ties a rope to his wrist, so the sea can't take him.
+[hushed wonder, then rising joy] Then, the water changes colour. Land is close.
+[joyful and relieved, voice lifting] Three fishermen from Brazil find him. And he walks ashore.
+[calm, gentle and moving, slowing down at the end] They tell him it's a record. He says, I hope no one will ever have to break it.

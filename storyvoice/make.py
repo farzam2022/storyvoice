@@ -75,13 +75,15 @@ def make(story, voice, out, takes=2, amount=0.55, models=None, say=print):
             f"movement {take.movement:.1f}{note}")
     converter.close()
 
-    track_out, timing, at = [], [], 0.15
+    track_out, timing, lines, at = [], [], [], 0.15
     track_out.append(np.zeros(int(at * SR), np.float32))
     for i, (line, take) in enumerate(zip(story.lines, best)):
         # lines keep part of the actor's loudness, so a shout stays louder than a whisper
         gain = 0.08 / level(take.audio) * float(np.clip((take.loudness / typical) ** 0.5, 0.65, 1.5))
         x = np.tanh(take.audio * gain / 0.8) * 0.8
-        timing += [(w, round(at + a, 3), round(at + b, 3)) for w, a, b in words.align(line.text, take.heard, len(x) / SR)]
+        said = [(w, round(at + a, 3), round(at + b, 3)) for w, a, b in words.align(line.text, take.heard, len(x) / SR)]
+        timing += said
+        lines.append(dict(i=i, start=round(at, 3), end=round(at + len(x) / SR, 3), words=[[w, a] for w, a, _ in said]))
         gap = np.zeros(int(story.pause * SR), np.float32)
         track_out += [x.astype(np.float32), gap]
         at += (len(x) + len(gap)) / SR
@@ -94,5 +96,6 @@ def make(story, voice, out, takes=2, amount=0.55, models=None, say=print):
                    movement=round(t.movement, 1), longest_pause=round(t.pause, 2),
                    heard=" ".join(w[0] for w in t.heard)) for l, t in zip(story.lines, best)]
     (out / "words.json").write_text(json.dumps([dict(word=w, start=a, end=b) for w, a, b in timing], indent=1, ensure_ascii=False))
+    (out / "timing.json").write_text(json.dumps(lines, indent=1, ensure_ascii=False), encoding="utf-8")
     (out / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
     return report, len(full) / SR

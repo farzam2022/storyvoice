@@ -18,3 +18,5 @@ __pycache__/
 dist/
 .pytest_cache/
 .DS_Store
+node_modules/
+film/build/
