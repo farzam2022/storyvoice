@@ -1,0 +1,20 @@
+# never commit voices or generated audio
+*.wav
+*.m4a
+*.mp3
+*.mp4
+*.aiff
+*.flac
+*.ogg
+*.opus
+*.caf
+*.qta
+voices/
+out/
+*.safetensors
+__pycache__/
+*.egg-info/
+.venv/
+dist/
+.pytest_cache/
+.DS_Store

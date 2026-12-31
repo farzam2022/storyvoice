@@ -1,0 +1,9 @@
+# An invented story, free to use. Text in [brackets] tells the actor how to say the line.
+voice: A man in his late twenties with a medium-low, natural voice
+pause: 0.45
+
+[calm and warm, setting the scene] Every night, Tom lights the lamp in the old lighthouse.
+[curious, slightly uneasy] But tonight, the lamp is already burning.
+[terrified whisper, trembling] And there are wet footprints on the stairs.
+[shouting in panic] Who's there? Come out!
+[hushed relief, then a smile] It's only his brother, home from the sea.
